@@ -4,7 +4,7 @@ M.palette = {
   ---------------------------------------------------------------------------
   -- CORE BACKGROUND SHADES (dark → light)
   -- bg0: Extreme darkest background. Use sparingly (e.g. backdrop, contrast)
-  bg0 = "#1b5d6c",
+  bg0 = "#000000",
   -- bg1: Primary editor background (Normal). Change this first when theming.
   bg1 = "#4b7b82",
   -- bg2: Secondary surface (CursorLine, popup menus, subtle panels, selection bg)
